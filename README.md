@@ -6,6 +6,14 @@ Unlike standard navigation applications that rank routes purely on travel time o
 
 ---
 
+## 🌐 Live Demo
+
+**Live site:** [https://accesspath-eight.vercel.app/](https://accesspath-eight.vercel.app/)
+
+![AccessPath homepage — "Navigate your city by accessibility, not just distance."](public/screenshot.png)
+
+---
+
 ## 🌟 Key Features
 - **Accessibility-Aware Routing**: Fetches alternatives using OpenRouteService wheelchair profiles (with OSRM fallback) and evaluates routes using physical barriers, elevator transitions, ramp availability, and stair penalties.
 - **Exploration & Filtering**: Search vetted accessible venues by name, address, category, and feature checklists (wheelchairs, ramps, elevators, accessible restrooms).
